@@ -1,0 +1,1 @@
+- [DeployPulse Project](project_deploypulse.md) — full-stack self-hosted deployment tracking platform, built from scratch per the master build prompt
